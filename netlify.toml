@@ -1,4 +1,4 @@
-# Configuration Netlify — site de l'ONG Happy Mum's (onghappymums.org)
+# Configuration Netlify — site de l'ONG Happy Mum's (onghappymums.com)
 # Le site est statique : aucun build, on publie le dossier tel quel.
 [build]
   publish = "."
@@ -12,7 +12,7 @@
     X-Frame-Options = "DENY"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
-    # HSTS : à activer seulement après avoir vérifié que onghappymums.org et www.onghappymums.org
+    # HSTS : à activer seulement après avoir vérifié que onghappymums.com et www.onghappymums.com
     # fonctionnent bien en HTTPS dans Netlify (Domain management > HTTPS).
     # Strict-Transport-Security = "max-age=31536000; includeSubDomains"
 
@@ -24,8 +24,8 @@
 
 # Version unique du domaine : sans www
 [[redirects]]
-  from = "https://www.onghappymums.org/*"
-  to = "https://onghappymums.org/:splat"
+  from = "https://www.onghappymums.com/*"
+  to = "https://onghappymums.com/:splat"
   status = 301
   force = true
 

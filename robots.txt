@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 Disallow: /merci
 
-Sitemap: https://onghappymums.org/sitemap.xml
+Sitemap: https://onghappymums.com/sitemap.xml

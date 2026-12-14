@@ -72,7 +72,7 @@ def footer():
    <div><h4>S'engager</h4><ul><li><a href="nous-soutenir.html">Nous soutenir</a></li><li><a href="contact.html">Contact</a></li><li>+225 07 13 51 26 98</li><li><a href="https://wa.me/message/XBW374TYVRKBL1" target="_blank" rel="noopener noreferrer">WhatsApp · écrire à l'ONG</a></li><li><a href="https://www.tiktok.com/@onghappymums" target="_blank" rel="noopener noreferrer">TikTok · @onghappymums</a></li><li><a href="https://www.instagram.com/onghappymums/" target="_blank" rel="noopener noreferrer">Instagram · @onghappymums</a></li><li><a href="https://www.facebook.com/share/1JFg1kaCzz/" target="_blank" rel="noopener noreferrer">Facebook · ONG Happy Mum's</a></li></ul></div>
   </div>
   <nav class="footer-legal" aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="politique-de-confidentialite.html">Politique de confidentialité</a><a href="politique-de-cookies.html">Politique de cookies</a><a href="conditions-generales-utilisation.html">Conditions générales d'utilisation</a><button type="button" class="footer-cookies" data-cookie-settings>Gérer les cookies</button></nav>
-  <div class="footer-bottom"><span>© <span data-year>2026</span> ONG Happy Mum's · Tous droits réservés.</span><span>Site officiel de l'organisation · onghappymums.org</span></div>
+  <div class="footer-bottom"><span>© <span data-year>2026</span> ONG Happy Mum's · Tous droits réservés.</span><span>Site officiel de l'organisation · onghappymums.com</span></div>
  </div>
 </footer>
 <a class="btn mobile-cta" href="nous-soutenir.html">Nous soutenir <span class="arrow">↗</span></a>'''
@@ -98,7 +98,7 @@ def crumbs(items):
 def cta_band(title="Votre engagement peut contribuer à changer des réalités.", text="Partenaire, établissement, bénévole ou donateur : votre soutien rend l'information et les ressources plus accessibles aux femmes et aux jeunes filles.", btn=("nous-soutenir.html","Découvrir comment agir")):
     return f'<section class="cta-band"><div class="container cta-inner"><div><h2>{title}</h2><p>{text}</p></div><a class="btn light" href="{btn[0]}">{btn[1]} <span class="arrow">↗</span></a></div></section>'
 
-SITE = "https://onghappymums.org"
+SITE = "https://onghappymums.com"
 LEGAL_LABELS = {"mentions-legales.html":"Mentions légales","politique-de-confidentialite.html":"Politique de confidentialité","politique-de-cookies.html":"Politique de cookies","conditions-generales-utilisation.html":"Conditions générales d'utilisation"}
 SITEMAP = []   # (url, file) des pages indexables
 CRUMBS_LD = {}
@@ -708,7 +708,7 @@ def legal_page(file, h1, lead, desc, body, toc):
 
 ml = f'''
 <h2 id="editeur">1. Éditeur du site</h2>
-<p>Le site onghappymums.org est édité par :</p>
+<p>Le site onghappymums.com est édité par :</p>
 <ul>
 <li><b>Dénomination :</b> ONG Happy Mum's</li>
 <li><b>Forme juridique :</b> association régie par la loi n° 60-315 du 21 septembre 1960 relative aux associations</li>
@@ -723,7 +723,7 @@ ml = f'''
 <h2 id="hebergeur">3. Hébergeur</h2>
 <p>Netlify, Inc., 101 2nd Street, Suite 575, San Francisco, CA 94105, États-Unis. Site : <a href="https://www.netlify.com" target="_blank" rel="noopener noreferrer">www.netlify.com</a>. Adresse relevée dans les conditions contractuelles publiées par Netlify..</p>
 <h2 id="domaine">4. Nom de domaine</h2>
-<p>Nom de domaine : onghappymums.org. Les informations d'enregistrement du nom de domaine sont disponibles sur demande auprès de l'ONG.</p>
+<p>Nom de domaine : onghappymums.com, enregistré auprès de LWS (Ligne Web Services, 10 rue Penthièvre, 75008 Paris, France).</p>
 <h2 id="propriete">5. Propriété intellectuelle</h2>
 <p>L'ensemble des contenus du site appartient à l'ONG Happy Mum's, sauf mention contraire : textes, logo, identité visuelle, vidéos ON EXPLIQUE, illustrations et photographies.</p>
 <p><b>Tous droits réservés.</b> Aucune reproduction, représentation, modification, diffusion ou réutilisation, totale ou partielle, n'est autorisée sans l'accord écrit et préalable de l'ONG Happy Mum's. Cette règle s'applique quel que soit le support et quel que soit l'usage, y compris éducatif ou non commercial. Les demandes d'autorisation passent par la <a href="contact.html">page Contact</a>.</p>
@@ -738,7 +738,7 @@ ml = f'''
 <h2 id="droit">9. Droit applicable</h2>
 <p>Le présent site et ses mentions légales sont soumis au droit ivoirien. Tout litige relève des juridictions compétentes de Côte d'Ivoire.</p>
 '''
-legal_page("mentions-legales.html","Mentions légales","Qui édite le site onghappymums.org, qui l'héberge, et à quelles conditions ses contenus peuvent être utilisés.","Mentions légales du site de l'ONG Happy Mum's : éditeur, directrice de publication, hébergeur, propriété intellectuelle et droit applicable.", ml,
+legal_page("mentions-legales.html","Mentions légales","Qui édite le site onghappymums.com, qui l'héberge, et à quelles conditions ses contenus peuvent être utilisés.","Mentions légales du site de l'ONG Happy Mum's : éditeur, directrice de publication, hébergeur, propriété intellectuelle et droit applicable.", ml,
  [("editeur","Éditeur"),("hebergeur","Hébergeur"),("propriete","Propriété intellectuelle"),("responsabilite","Responsabilité"),("droit","Droit applicable")])
 
 pc = f'''
@@ -815,7 +815,7 @@ legal_page("politique-de-cookies.html","Politique de cookies","Le site ne dépos
 
 cgu = f'''
 <h2 id="objet">1. Objet</h2>
-<p>Ces conditions fixent les règles d'utilisation du site onghappymums.org, édité par l'ONG Happy Mum's. En utilisant le site, vous les acceptez.</p>
+<p>Ces conditions fixent les règles d'utilisation du site onghappymums.com, édité par l'ONG Happy Mum's. En utilisant le site, vous les acceptez.</p>
 <h2 id="acces">2. Accès au site</h2>
 <p>Le site est accessible gratuitement, sans création de compte. L'ONG peut le modifier, le suspendre ou l'interrompre, notamment pour maintenance, sans préavis.</p>
 <h2 id="contenus">3. Nature des contenus</h2>
@@ -833,7 +833,7 @@ cgu = f'''
 <h2 id="droit">9. Droit applicable et modification</h2>
 <p>Ces conditions sont soumises au droit ivoirien. L'ONG peut les modifier ; la version en vigueur est celle publiée sur cette page, avec sa date.</p>
 '''
-legal_page("conditions-generales-utilisation.html","Conditions générales d'utilisation","Les règles d'utilisation du site onghappymums.org.","Conditions générales d'utilisation du site de l'ONG Happy Mum's : accès, nature des contenus, formulaire, propriété intellectuelle et droit applicable.", cgu,
+legal_page("conditions-generales-utilisation.html","Conditions générales d'utilisation","Les règles d'utilisation du site onghappymums.com.","Conditions générales d'utilisation du site de l'ONG Happy Mum's : accès, nature des contenus, formulaire, propriété intellectuelle et droit applicable.", cgu,
  [("objet","Objet"),("contenus","Contenus"),("usage","Formulaire"),("propriete","Propriété intellectuelle"),("droit","Droit applicable")])
 
 
@@ -2571,7 +2571,7 @@ page("merci.html","Message envoyé · ONG Happy Mum's","Votre message a bien ét
 <div class="ph-actions"><a class="btn" href="index.html">Retour à l'accueil</a><a class="btn secondary" href="https://wa.me/message/XBW374TYVRKBL1" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div></section>''', cta=False, nav=False, robots="noindex, follow")
 
 open(os.path.join(OUT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>2026-12-08</lastmod></url>\n" for u,_ in SITEMAP) + "</urlset>\n")
-open(os.path.join(OUT,"robots.txt"),"w").write("# ONG Happy Mum's\nUser-agent: *\nAllow: /\nDisallow: /merci\n\nSitemap: https://onghappymums.org/sitemap.xml\n")
+open(os.path.join(OUT,"robots.txt"),"w").write("# ONG Happy Mum's\nUser-agent: *\nAllow: /\nDisallow: /merci\n\nSitemap: https://onghappymums.com/sitemap.xml\n")
 
 print("ok", len(SITEMAP), "pages dans le sitemap")
 
