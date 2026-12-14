@@ -341,7 +341,45 @@ page("index.html","ONG Happy Mum's — Faire de la dignité des femmes et des fi
  home, scripts=["on-explique.js"])
 
 # ------------------------------------------------------------------ L'ONG
-team = [("SA","Sita Audrey Flore","Présidente fondatrice"),("CE","Carine Ehui","Trésorière"),("KT","Kariata Touré","Membre"),("MB","Marie Paule Bindedou","Collaboratrice bénévole")]
+team = [
+ ("sita","equipe-sita-audrey-flore.jpg","Sita Audrey Flore Mamadou\u2011Vehi","Présidente fondatrice",
+  "Entrepreneure sociale et dirigeante associative ivoirienne, elle a fondé l'ONG Happy Mum's en 2019. Son engagement s'inscrit au croisement des droits des femmes et des filles, de la santé et des droits sexuels et reproductifs, de l'innovation sociale et du développement durable.",
+  ["Sita Audrey Flore Mamadou-Vehi est une entrepreneure sociale et dirigeante associative ivoirienne, fondatrice et présidente de l'ONG Happy Mum's, créée en 2019. Son engagement s'inscrit au croisement des droits des femmes et des filles, de la santé et des droits sexuels et reproductifs, de l'innovation sociale et du développement durable.",
+   "Depuis plusieurs années, elle œuvre à faire de l'éducation, de l'accès à l'information et de la mobilisation communautaire des leviers d'amélioration des conditions de vie des femmes et des jeunes filles. À travers Happy Mum's, elle impulse des initiatives de sensibilisation à la santé menstruelle, de prévention des grossesses précoces, de promotion du leadership féminin et de lutte contre les violences basées sur le genre.",
+   "Convaincue du potentiel de l'innovation numérique comme outil d'inclusion et d'émancipation, elle contribue au développement de solutions éducatives accessibles, notamment Quiz Dignité et Cycle+, qui associent technologies numériques, apprentissage interactif et éducation à la santé menstruelle. Elle porte également un intérêt particulier à la valorisation du patrimoine féminin africain et à la création de nouveaux espaces d'apprentissage destinés aux jeunes générations.",
+   "Son parcours s'enrichit d'expériences et de formations dans les domaines de l'entrepreneuriat, des droits de l'enfant, du leadership et de la programmation sensible aux conflits. Sa participation à des rencontres et initiatives panafricaines et internationales nourrit une vision qui dépasse les interventions communautaires : faire reconnaître les droits, les besoins et les réalités des femmes et des filles comme des priorités du développement et des politiques publiques.",
+   "Elle accorde par ailleurs une place croissante à la justice climatique, notamment aux interactions entre les crises environnementales, la précarité menstruelle et la continuité des services de santé sexuelle et reproductive.",
+   "À travers son leadership, Sita Audrey Flore Mamadou-Vehi défend une approche du développement dans laquelle les femmes et les filles ne sont pas uniquement bénéficiaires des actions, mais actrices à part entière des transformations sociales, éducatives et institutionnelles.",
+   "<strong>Son ambition :</strong> contribuer à faire émerger une génération de femmes et de filles informées de leurs droits, capables de faire des choix éclairés et pleinement actrices de leur avenir."]),
+ ("carine","equipe-carine-ehui.jpg","Carine Ehui","Trésorière",
+  "Elle rejoint Happy Mum's en 2020 comme bénévole. Devenue trésorière, elle contribue à la gestion financière, au suivi des ressources et à la bonne utilisation des moyens mobilisés pour les programmes de l'ONG.",
+  ["Certaines histoires d'engagement commencent par un simple geste de solidarité. Celle de Carine Ehui au sein de l'ONG Happy Mum's commence en 2020, lorsqu'elle rejoint l'organisation en qualité de bénévole.",
+   "À ses débuts, elle participe à la dynamique associative et découvre progressivement les réalités de l'engagement communautaire, les exigences du travail de terrain et l'importance de contribuer à des initiatives qui améliorent les conditions de vie des femmes et des jeunes filles.",
+   "Au fil de son parcours, son implication au sein de l'organisation évolue. De bénévole, elle devient aujourd'hui Trésorière de l'ONG Happy Mum's, une fonction qui l'inscrit au cœur de la gouvernance et du suivi financier de l'organisation.",
+   "Dans ses responsabilités, elle contribue à la gestion financière, au suivi des ressources et à la bonne utilisation des moyens mobilisés pour soutenir les programmes et les activités de l'ONG.",
+   "Son parcours illustre une dimension essentielle de la vie associative : la possibilité de grandir au sein d'une organisation, d'y développer ses responsabilités et de participer durablement à sa structuration.",
+   "De son engagement bénévole en 2020 à ses responsabilités actuelles, Carine Ehui poursuit son parcours au service de la mission de Happy Mum's."]),
+ ("marie-paule","equipe-marie-paule-bindedou.jpg","Marie-Paule Bindedou","Responsable bénévole et animatrice communautaire",
+  "Elle met son énergie, son aisance relationnelle et ses capacités d'animation au service des actions de sensibilisation et de proximité. Particulièrement appréciée des enfants, elle transforme les séances en vrais moments d'échange.",
+  ["Au sein de l'ONG Happy Mum's, Marie-Paule Bindedou occupe une place essentielle dans la mobilisation communautaire et l'animation des activités de terrain. Responsable bénévole, elle met son énergie, son aisance relationnelle et ses capacités d'animation au service des actions de sensibilisation et de proximité menées par l'organisation.",
+   "Elle se distingue par sa capacité à mobiliser les publics, capter l'attention, faciliter les échanges et instaurer une atmosphère propice à la participation. Auprès des femmes, des jeunes filles et des enfants, elle sait adapter son approche, rendre les messages accessibles et transformer les séances de sensibilisation en véritables moments d'interaction et d'apprentissage.",
+   "Dotée d'un excellent sens du contact et d'une personnalité dynamique, Marie-Paule apporte une dimension humaine et participative aux interventions communautaires. Sa spontanéité, sa créativité dans l'animation et sa capacité à mettre les participants à l'aise font partie de ses atouts les plus remarquables. Particulièrement appréciée des enfants, elle sait créer un environnement dans lequel ils se sentent écoutés, impliqués et libres de participer.",
+   "À travers son engagement, elle contribue à renforcer le lien entre Happy Mum's et les communautés, tout en favorisant une approche de sensibilisation vivante, inclusive et accessible.",
+   "<strong>Sa force :</strong> savoir mobiliser les personnes, donner vie aux échanges et faire passer des messages importants avec proximité, énergie et authenticité."]),
+]
+def team_card(t):
+    k,img,n,r,short,full=t
+    return f'''<article class="tm-card reveal"><div class="tm-photo"><img src="assets/img/{img}" alt="Portrait de {n}" width="600" height="600" loading="lazy" decoding="async"></div>
+  <h3>{n}</h3><p class="tm-role">{r}</p><p class="tm-bio">{short}</p>
+  <button type="button" class="tm-more" data-bio="bio-{k}" aria-haspopup="dialog">En savoir plus <span aria-hidden="true">→</span></button></article>'''
+def team_dialog(t):
+    k,img,n,r,short,full=t
+    paras="".join(f"<p>{x}</p>" for x in full)
+    return f'''<dialog class="tm-dialog" id="bio-{k}" aria-labelledby="bio-{k}-t"><div class="tm-dialog-in">
+  <button type="button" class="tm-close" aria-label="Fermer">×</button>
+  <div class="tm-dialog-head"><img src="assets/img/{img}" alt="" width="600" height="600" loading="lazy"><div><h3 id="bio-{k}-t">{n}</h3><p class="tm-role">{r}</p></div></div>
+  <div class="tm-dialog-body">{paras}</div></div></dialog>'''
+
 ong = f'''<section class="ph"><div class="container">{crumbs([("ong.html","L'ONG")])}
  <div class="ph-grid"><div><span class="eyebrow">L'ONG Happy Mum's</span><h1>Une organisation engagée pour transformer les réalités vécues par les femmes et les filles.</h1><p class="lead">Fondée en 2019 à Abidjan, en Côte d'Ivoire, l'ONG Happy Mum's agit pour la santé, la dignité et les droits des femmes et des jeunes filles.</p>
   <div class="ph-actions"><a class="btn" href="#histoire">Notre histoire</a><a class="btn secondary" href="#equipe">Notre équipe</a></div></div>
@@ -367,9 +405,11 @@ ong = f'''<section class="ph"><div class="container">{crumbs([("ong.html","L'ONG
  </div>
 </div></section>
 <section class="section"><div class="container"><div class="big-quote reveal"><span class="eyebrow" style="color:#ff9db0">Notre ambition</span><p style="margin-top:18px">Contribuer à une société dans laquelle aucune fille ne voit son éducation, sa santé, sa dignité ou ses perspectives d'avenir limitées par sa condition sociale ou son genre.</p></div></div></section>
-<section class="section programs" id="equipe"><div class="container">
- <div class="section-head reveal"><div><span class="eyebrow">Notre équipe</span><h2>Les personnes derrière Happy Mum's.</h2></div><p>Une équipe engagée, appuyée sur le terrain par des bénévoles et des relais communautaires.</p></div>
- <div class="card-grid">{"".join(f'<div class="member reveal"><div class="avatar" aria-hidden="true">{i}</div><h3>{n}</h3><p>{r}</p></div>' for i,n,r in team)}</div>
+<section class="section team" id="equipe" aria-labelledby="equipe-titre"><div class="container">
+ <div class="tm-head reveal"><span class="eyebrow">Notre équipe</span><h2 id="equipe-titre">Les personnes derrière <span class="tm-mark">Happy Mum's</span></h2>
+  <p>Une équipe engagée, appuyée sur le terrain par des bénévoles et des relais communautaires.</p></div>
+ <div class="tm-grid">{"".join(team_card(t) for t in team)}</div>
+ {"".join(team_dialog(t) for t in team)}
  <div class="section-cta"><a class="btn" href="nous-soutenir.html#benevolat">Rejoindre l'équipe comme bénévole <span class="arrow">↗</span></a><a class="btn secondary" href="domaines.html">Nos domaines d'intervention</a></div>
 </div></section>'''
 page("ong.html","L'ONG — Histoire, mission et équipe · ONG Happy Mum's","Histoire, mission, vision, valeurs et équipe de l'ONG Happy Mum's, fondée en 2019 à Abidjan.", ong, ld_type="AboutPage")

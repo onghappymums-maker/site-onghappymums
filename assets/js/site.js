@@ -139,3 +139,14 @@ document.querySelectorAll('[data-year]').forEach(n=>n.textContent=new Date().get
  document.addEventListener('click',function(e){if(e.target.closest('[data-cookie-settings]')){e.preventDefault();fermer();ouvrir();var f=bandeau.querySelector('[data-c="oui"]');f&&f.focus()}});
  var c=lire();if(c==='oui')lancerGA();else if(c===null)ouvrir();
 })();
+
+/* Équipe : biographies complètes dans une fenêtre */
+(function(){
+ document.querySelectorAll('[data-bio]').forEach(function(btn){
+  var d=document.getElementById(btn.getAttribute('data-bio'));if(!d||!d.showModal)return;
+  btn.addEventListener('click',function(){d.showModal();});
+  d.querySelector('.tm-close').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+  d.addEventListener('close',function(){btn.focus();});
+ });
+})();
