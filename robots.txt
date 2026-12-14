@@ -1,0 +1,6 @@
+# ONG Happy Mum's
+User-agent: *
+Allow: /
+Disallow: /merci
+
+Sitemap: https://onghappymums.org/sitemap.xml

@@ -1,0 +1,17 @@
+SITE ONG HAPPY MUM'S — dossier prêt pour Netlify (onghappymums.org)
+
+METTRE EN LIGNE
+1. Sur app.netlify.com : « Add new site » > « Deploy manually », puis glisser ce dossier entier.
+2. Domain management : ajouter onghappymums.org, suivre les instructions DNS, attendre le certificat HTTPS.
+3. Forms : activer la détection des formulaires, puis dans « Form notifications » ajouter l'adresse
+   e-mail qui doit recevoir les messages du formulaire de contact.
+4. Envoyer un message test depuis la page Contact.
+5. Une fois HTTPS validé, activer la ligne Strict-Transport-Security dans netlify.toml.
+6. Google Search Console : ajouter le site et envoyer sitemap.xml.
+
+À GARDER DANS VOS DOSSIERS
+- Les autorisations des parents et des établissements pour les photos de mineures.
+- L'arrêté d'autorisation, dès sa délivrance (à ajouter alors dans les mentions légales).
+
+CONTENU
+62 pages HTML, assets/ (css, js, polices, images, vidéos), netlify.toml (sécurité), robots.txt, sitemap.xml.
