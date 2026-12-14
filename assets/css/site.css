@@ -734,3 +734,7 @@ body.menu-open{overflow:hidden}
 .cookie-actions .btn{padding:11px 18px;font-size:14px}
 .footer-cookies{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:640px){.cookie-bar{flex-direction:column;align-items:stretch;left:10px;right:10px;bottom:10px;padding:16px}.cookie-actions .btn{flex:1;justify-content:center}}
+
+/* Page Contact : intitulés 19 px semi-gras, informations 18 px normales */
+.contact-link>span:last-child{font-size:18px;font-weight:400;line-height:1.45}
+.contact-link b{font-size:19px;font-weight:600;line-height:1.3}
