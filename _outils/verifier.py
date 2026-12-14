@@ -6,7 +6,7 @@ async def main():
   for f in glob.glob(D+'*.html'):
     s=open(f).read()
     for h in re.findall(r'href="([^"#?:/][^"#?:]*\.html)',s)+re.findall(r'src="(assets/[^"]+)"',s)+re.findall(r'href="(assets/[^"]+)"',s):
-      if not os.path.exists(D+h): bad.append((os.path.basename(f),h))
+      if not os.path.exists(D+h.split("?")[0]): bad.append((os.path.basename(f),h))
     for h,a in re.findall(r'href="([^"#?:/]*\.html)?(?:\?[^"#]*)?#([\w-]+)"',s):
       tgt=D+h if h else f
       if f'id="{a}"' not in open(tgt).read(): bad.append((os.path.basename(f),h,a))

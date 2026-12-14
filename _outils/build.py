@@ -5,6 +5,11 @@ import os
 import re
 OUT = os.path.dirname(os.path.abspath(__file__))
 if os.path.basename(OUT) == "_outils": OUT = os.path.dirname(OUT)  # dans le dépôt GitHub, build.py vit dans _outils/
+import hashlib
+def ASSET_V(rel):
+    """Empreinte courte du fichier : change dès que le fichier change, pour que les navigateurs rechargent la nouvelle version."""
+    try: return hashlib.md5(open(os.path.join(OUT,"assets",rel),"rb").read()).hexdigest()[:8]
+    except OSError: return "1"
 U = "https://images.unsplash.com/"
 IMG = {
  "hero": "assets/img/terrain-timbe-2022-kits.jpg",
@@ -48,7 +53,6 @@ def header(cur):
     util = "".join(a(f,l,"ulink") for f,l in UTIL)
     mob = "".join(a(f,l) for f,l in PAGES)
     return f'''<a class="skip" href="#contenu">Aller au contenu</a>
-<div class="topline"><div class="container"><span>ONG ivoirienne · Fondée en 2019 · Abidjan</span><span>Informer. Éduquer. Agir pour la dignité et les droits des femmes et des filles.</span></div></div>
 <header class="hd">
  <div class="container hd-row">
   <a class="brand" href="index.html" aria-label="ONG Happy Mum's, retour à l'accueil"><img class="logo" src="assets/img/logo-happy-mums-130.png" alt="Happy Mum's" width="112" height="130"><span class="brandname">ONG Happy Mum's</span></a>
@@ -149,7 +153,7 @@ def page(file, title, desc, body, *, scripts=(), body_attr="", cta=True, extra_h
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v={ASSET_V('css/site.css')}">
 {ld}{extra_head}</head>
 <body{body_attr}>
 {header(file)}
@@ -159,8 +163,8 @@ def page(file, title, desc, body, *, scripts=(), body_attr="", cta=True, extra_h
 {cta_band() if cta else ""}
 {pagenav(file) if nav else ""}
 {footer()}
-<script src="assets/js/site.js"></script>
-{"".join(f'<script src="assets/js/{s}"></script>' for s in scripts)}
+<script src="assets/js/site.js?v={ASSET_V('js/site.js')}"></script>
+{"".join(f'<script src="assets/js/{s}?v={ASSET_V("js/"+s)}"></script>' for s in scripts)}
 </body>
 </html>
 '''

@@ -15,8 +15,8 @@ for f in sorted(os.listdir(src)):
     if not f.endswith('.html'): continue
     h=open(f'{src}/{f}').read()
     h=re.sub(r'<link[^>]+rel="preload"[^>]+>','',h)
-    h=re.sub(r'<link[^>]+href="assets/css/site\.css"[^>]*>',lambda m:'<style>'+css+'</style>',h)
-    h=re.sub(r'<script[^>]+src="assets/js/([\w.\-]+)"[^>]*></script>',lambda m:'<script>'+js[m.group(1)].replace('</script','<\\/script')+'</script>',h)
+    h=re.sub(r'<link[^>]+href="assets/css/site\.css(?:\?v=\w+)?"[^>]*>',lambda m:'<style>'+css+'</style>',h)
+    h=re.sub(r'<script[^>]+src="assets/js/([\w.\-]+)(?:\?v=\w+)?"[^>]*></script>',lambda m:'<script>'+js[m.group(1)].replace('</script','<\\/script')+'</script>',h)
     h=re.sub(r' srcset="[^"]*" sizes="[^"]*"','',h)
     h=img(h); open(f'{dst}/{f}','w').write(h)
 print('ok')
