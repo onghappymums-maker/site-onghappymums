@@ -51,7 +51,7 @@ def header(cur):
 <div class="topline"><div class="container"><span>ONG ivoirienne · Fondée en 2019 · Abidjan</span><span>Informer. Éduquer. Agir pour la dignité et les droits des femmes et des filles.</span></div></div>
 <header class="hd">
  <div class="container hd-row">
-  <a class="brand" href="index.html" aria-label="ONG Happy Mum's, retour à l'accueil"><img class="logo" src="assets/img/logo-happy-mums-130.png" alt="Happy Mum's" width="112" height="130"><span class="brandname">ONG Happy Mum's<small>Côte d'Ivoire · depuis 2019</small></span></a>
+  <a class="brand" href="index.html" aria-label="ONG Happy Mum's, retour à l'accueil"><img class="logo" src="assets/img/logo-happy-mums-130.png" alt="Happy Mum's" width="112" height="130"><span class="brandname">ONG Happy Mum's</span></a>
   <div class="hd-util">{util}{a("nous-soutenir.html","Nous soutenir <span class=arrow>↗</span>","btn")}<button class="burger" id="menuBtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navlinks">☰</button></div>
  </div>
  <nav class="mainnav" aria-label="Navigation principale"><ul class="container">{main}</ul></nav>
