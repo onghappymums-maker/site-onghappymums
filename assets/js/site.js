@@ -106,3 +106,36 @@ document.querySelectorAll('[data-year]').forEach(n=>n.textContent=new Date().get
  if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting&&!v.paused&&v.muted)v.pause();else if(e.isIntersecting&&v.paused&&v.muted&&!reduce&&!v.dataset.user&&!v.ended&&!sec.hidden)v.play().catch(()=>{})}),{threshold:.25}).observe(v)}
  ui();
 })();
+
+/* Mesure d'audience Google Analytics : chargée seulement après « Accepter ». Choix gardé 6 mois. */
+(function(){
+ var GA_ID='G-41FD85SDZ0', KEY='hmCookieConsent', SIX_MOIS=182*864e5;
+ function lire(){try{var v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&Date.now()-v.t<SIX_MOIS)return v.c}catch(e){}return null}
+ function ecrire(c){try{localStorage.setItem(KEY,JSON.stringify({c:c,t:Date.now()}))}catch(e){}}
+ var charge=false;
+ function lancerGA(){
+  if(charge)return;charge=true;
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+  gtag('js',new Date());gtag('config',GA_ID);
+  var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);
+ }
+ function effacerGA(){
+  window['ga-disable-'+GA_ID]=true;
+  var h=location.hostname.split('.'),doms=['',location.hostname];
+  for(var i=1;i<h.length-1;i++)doms.push('.'+h.slice(i).join('.'));
+  document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();
+   if(n==='_ga'||n.indexOf('_ga_')===0)doms.forEach(function(d){document.cookie=n+'=; Max-Age=0; path=/'+(d?'; domain='+d:'')})});
+ }
+ var bandeau=null;
+ function fermer(){if(bandeau){bandeau.remove();bandeau=null}}
+ function choisir(c){ecrire(c);fermer();if(c==='oui')lancerGA();else{effacerGA();if(charge)location.reload()}}
+ function ouvrir(){
+  if(bandeau)return;
+  bandeau=document.createElement('div');bandeau.className='cookie-bar';bandeau.setAttribute('role','region');bandeau.setAttribute('aria-label','Cookies de mesure d’audience');
+  bandeau.innerHTML='<p><b>Nous aider à mieux vous informer ?</b> Avec votre accord, nous comptons les visites du site avec Google Analytics (cookies de mesure d’audience). Sans votre accord, rien n’est déposé. <a href="politique-de-cookies.html">En savoir plus</a></p><div class="cookie-actions"><button type="button" class="btn secondary" data-c="non">Refuser</button><button type="button" class="btn" data-c="oui">Accepter</button></div>';
+  bandeau.addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(b)choisir(b.getAttribute('data-c'))});
+  document.body.appendChild(bandeau);
+ }
+ document.addEventListener('click',function(e){if(e.target.closest('[data-cookie-settings]')){e.preventDefault();fermer();ouvrir();var f=bandeau.querySelector('[data-c="oui"]');f&&f.focus()}});
+ var c=lire();if(c==='oui')lancerGA();else if(c===null)ouvrir();
+})();

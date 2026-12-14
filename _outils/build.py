@@ -71,7 +71,7 @@ def footer():
    <div><h4>Nos actions</h4><ul><li><a href="actions-terrain.html">Actions terrain</a></li><li><a href="innovations.html">Nos innovations</a></li><li><a href="on-explique.html">ON EXPLIQUE</a></li><li><a href="international.html">International</a></li><li><a href="actualites.html">Actualités</a></li></ul></div>
    <div><h4>S'engager</h4><ul><li><a href="nous-soutenir.html">Nous soutenir</a></li><li><a href="contact.html">Contact</a></li><li>+225 07 13 51 26 98</li><li><a href="https://wa.me/message/XBW374TYVRKBL1" target="_blank" rel="noopener noreferrer">WhatsApp · écrire à l'ONG</a></li><li><a href="https://www.tiktok.com/@onghappymums" target="_blank" rel="noopener noreferrer">TikTok · @onghappymums</a></li><li><a href="https://www.instagram.com/onghappymums/" target="_blank" rel="noopener noreferrer">Instagram · @onghappymums</a></li><li><a href="https://www.facebook.com/share/1JFg1kaCzz/" target="_blank" rel="noopener noreferrer">Facebook · ONG Happy Mum's</a></li></ul></div>
   </div>
-  <nav class="footer-legal" aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="politique-de-confidentialite.html">Politique de confidentialité</a><a href="politique-de-cookies.html">Politique de cookies</a><a href="conditions-generales-utilisation.html">Conditions générales d'utilisation</a></nav>
+  <nav class="footer-legal" aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="politique-de-confidentialite.html">Politique de confidentialité</a><a href="politique-de-cookies.html">Politique de cookies</a><a href="conditions-generales-utilisation.html">Conditions générales d'utilisation</a><button type="button" class="footer-cookies" data-cookie-settings>Gérer les cookies</button></nav>
   <div class="footer-bottom"><span>© <span data-year>2026</span> ONG Happy Mum's · Tous droits réservés.</span><span>Site officiel de l'organisation · onghappymums.org</span></div>
  </div>
 </footer>
@@ -734,7 +734,7 @@ ml = f'''
 <h2 id="liens">7. Liens externes</h2>
 <p>Le site contient des liens vers d'autres sites : Quiz Dignité, Cycle+, WhatsApp, Wave, TikTok, Instagram, Facebook. Ces services ont leurs propres conditions et politiques de confidentialité. L'ONG n'est pas responsable de leur contenu ni de leur fonctionnement.</p>
 <h2 id="donnees">8. Données personnelles</h2>
-<p>Le traitement des données personnelles est décrit dans la <a href="politique-de-confidentialite.html">politique de confidentialité</a>. Le site ne dépose pas de cookies : voir la <a href="politique-de-cookies.html">politique de cookies</a>.</p>
+<p>Le traitement des données personnelles est décrit dans la <a href="politique-de-confidentialite.html">politique de confidentialité</a>. Le site ne dépose des cookies de mesure d'audience qu'avec votre accord : voir la <a href="politique-de-cookies.html">politique de cookies</a>.</p>
 <h2 id="droit">9. Droit applicable</h2>
 <p>Le présent site et ses mentions légales sont soumis au droit ivoirien. Tout litige relève des juridictions compétentes de Côte d'Ivoire.</p>
 '''
@@ -752,9 +752,10 @@ pc = f'''
 <tbody>
 <tr><td>Formulaire de contact</td><td>Nom, e-mail, téléphone (facultatif), objet, message, accord coché</td><td>Répondre à votre demande (information, partenariat, Box de Dignité, intervention, bénévolat, presse)</td><td>Votre demande et votre accord exprès</td><td>Le temps de traiter votre demande et d'assurer son suivi, puis suppression</td></tr>
 <tr><td>Visite du site</td><td>Adresse IP, date et heure, page demandée, type de navigateur</td><td>Sécurité et bon fonctionnement du site</td><td>Nécessité technique</td><td>Selon la politique de l'hébergeur Netlify</td></tr>
+<tr><td>Mesure d'audience, seulement si vous l'acceptez</td><td>Pages vues, durée de visite, provenance (réseau social, moteur de recherche…), pays et ville approximatifs, type d'appareil. Google Analytics n'enregistre pas votre adresse IP.</td><td>Savoir combien de personnes lisent le site et quels contenus les intéressent, pour mieux informer</td><td>Votre consentement, que vous pouvez retirer à tout moment</td><td>14 mois</td></tr>
 </tbody></table></div>
 <p>Le site ne propose pour l'instant ni inscription à une newsletter, ni formulaire de don, ni formulaire de bénévolat séparé. Les dons passent par le service Wave, sur son propre site. Cette politique sera mise à jour avant l'ouverture de tout nouveau formulaire.</p>
-<p>Le site n'utilise aucun outil de mesure d'audience et ne dépose aucun cookie.</p>
+<p>La mesure d'audience ne se déclenche que si vous cliquez sur « Accepter » dans le bandeau. Si vous refusez, ou si vous ne répondez pas, aucun cookie n'est déposé. Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies », en bas de chaque page.</p>
 <h2 id="sensibles">3. Données de santé et données des mineures</h2>
 <p>Le site ne demande aucune information sur votre santé, vos règles ou votre vie sexuelle. Merci de ne pas en indiquer dans vos messages. Si vous en avez besoin, parlez-en à un professionnel de santé.</p>
 <p>Si vous avez moins de 18 ans, demandez l'accord d'un parent ou d'un adulte responsable avant de nous écrire. Vous pouvez demander à tout moment l'effacement des données que vous nous avez transmises lorsque vous étiez mineure.</p>
@@ -764,6 +765,7 @@ pc = f'''
 <ul>
 <li><b>Netlify, Inc.</b> (États-Unis) : hébergement du site et réception des messages du formulaire.</li>
 <li><b>Google</b> (service Gmail) : messagerie sur laquelle l'ONG reçoit les notifications du formulaire et vos e-mails.</li>
+<li><b>Google</b> (service Google Analytics), seulement si vous l'acceptez : mesure d'audience du site.</li>
 </ul>
 <h2 id="transferts">5. Transferts hors de Côte d'Ivoire</h2>
 <p>Ces prestataires stockent ou traitent des données hors de Côte d'Ivoire, notamment aux États-Unis. La loi n° 2013-450 encadre ces transferts et les soumet à des formalités auprès de l'ARTCI, l'Autorité de protection des données à caractère personnel.</p>
@@ -788,24 +790,28 @@ legal_page("politique-de-confidentialite.html","Politique de confidentialité","
  [("responsable","Responsable"),("donnees","Données collectées"),("sensibles","Santé et mineures"),("transferts","Transferts"),("droits","Vos droits")])
 
 ck = f'''
-<h2 id="constat">1. Le site ne dépose aucun cookie</h2>
-<p>Un cookie est un petit fichier enregistré sur votre appareil par un site. Le site onghappymums.org n'en dépose aucun, et n'utilise aucun autre traceur : ni mesure d'audience, ni publicité, ni bouton de réseau social intégré.</p>
-<p>C'est pourquoi aucun bandeau de consentement n'est affiché : il n'y a rien à accepter ni à refuser.</p>
+<h2 id="constat">1. Ce que le site dépose, et quand</h2>
+<p>Un cookie est un petit fichier enregistré sur votre appareil par un site. Le site de l'ONG Happy Mum's n'en dépose qu'un seul type : les cookies de mesure d'audience de Google Analytics, et uniquement si vous les acceptez.</p>
+<p>À votre première visite, un bandeau vous propose d'accepter ou de refuser. Les deux boutons ont la même place. Tant que vous n'avez pas répondu, et si vous refusez, rien n'est déposé. Continuer à naviguer ne vaut pas acceptation.</p>
+<p>Votre choix est gardé dans votre navigateur pendant 6 mois, puis le bandeau vous est proposé de nouveau. Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies », en bas de chaque page. Si vous retirez votre accord, les cookies de mesure sont effacés.</p>
 <h2 id="inventaire">2. Inventaire des services utilisés</h2>
 <div class="scroll"><table>
 <thead><tr><th>Service</th><th>Rôle</th><th>Cookie déposé</th><th>Données transmises</th></tr></thead>
 <tbody>
+<tr><td>Google Analytics</td><td>Mesure d'audience : nombre de visiteurs, pages lues, provenance</td><td>Seulement si vous acceptez : _ga et _ga_… (durée : 13 mois au plus)</td><td>Pages vues, durée de visite, provenance, pays et ville approximatifs, type d'appareil. L'adresse IP n'est pas enregistrée.</td></tr>
+<tr><td>Votre choix sur les cookies</td><td>Se souvenir de votre réponse au bandeau</td><td>Aucun : le choix est gardé dans la mémoire locale de votre navigateur, sans être envoyé à personne</td><td>Aucune</td></tr>
 <tr><td>Netlify</td><td>Hébergement, formulaire de contact</td><td>Aucun</td><td>Adresse IP et données techniques de connexion ; contenu du formulaire si vous l'envoyez</td></tr>
 <tr><td>Polices DM Sans et Manrope</td><td>Typographie</td><td>Aucun</td><td>Aucune : les polices sont hébergées sur le site</td></tr>
 <tr><td>Vidéos ON EXPLIQUE</td><td>Lecture des épisodes</td><td>Aucun</td><td>Aucune : les vidéos sont hébergées sur le site</td></tr>
 <tr><td>WhatsApp, Wave, TikTok, Facebook, LinkedIn</td><td>Liens et boutons de partage</td><td>Aucun tant que vous ne cliquez pas</td><td>Aucune avant le clic ; ensuite, la politique du service concerné s'applique</td></tr>
 </tbody></table></div>
-<p>Relevé effectué le 8 décembre 2026. Il sera mis à jour après chaque modification technique du site.</p>
-<h2 id="avenir">3. Si un outil de mesure est ajouté</h2>
-<p>Si l'ONG ajoute un jour un outil qui dépose des cookies non essentiels, un bandeau sera installé avant toute utilisation. Il permettra d'accepter, de refuser ou de choisir les cookies, avec des cases non cochées par défaut, et de changer d'avis à tout moment. Continuer à naviguer ne vaudra pas acceptation. Cette page sera mise à jour en même temps.</p>
+<p>Relevé mis à jour le 14 décembre 2026, à l'ajout de la mesure d'audience.</p>
+<h2 id="avenir">3. Changer d'avis</h2>
+<p><button type="button" class="btn secondary" data-cookie-settings>Gérer mes cookies</button></p>
+<p>Vous pouvez aussi effacer les cookies depuis les réglages de votre navigateur. Pour toute question, utilisez le {CONTACT}.</p>
 '''
-legal_page("politique-de-cookies.html","Politique de cookies","Le site n'utilise aucun cookie. Voici le relevé des services qu'il utilise.","Politique de cookies du site de l'ONG Happy Mum's : aucun cookie ni traceur déposé, inventaire des services utilisés.", ck,
- [("constat","Aucun cookie"),("inventaire","Inventaire"),("avenir","Évolutions")])
+legal_page("politique-de-cookies.html","Politique de cookies","Le site ne dépose des cookies de mesure d'audience qu'avec votre accord. Voici le détail.","Politique de cookies du site de l'ONG Happy Mum's : mesure d'audience Google Analytics soumise à consentement, inventaire des services utilisés.", ck,
+ [("constat","Quand et quoi"),("inventaire","Inventaire"),("avenir","Changer d'avis")])
 
 cgu = f'''
 <h2 id="objet">1. Objet</h2>
