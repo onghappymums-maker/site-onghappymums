@@ -168,6 +168,8 @@ def page(file, title, desc, body, *, scripts=(), body_attr="", cta=True, extra_h
 </body>
 </html>
 '''
+    # Titres sans point final (évite l'effet « texte d'IA »)
+    html = re.sub(r'(<h[1-4]\b[^>]*>)(.*?)(?<![.])\.(\s*</h[1-4]>)', r'\1\2\3', html, flags=re.S)
     open(os.path.join(OUT, file), "w").write(html)
 
 # ------------------------------------------------------------------ ACCUEIL
